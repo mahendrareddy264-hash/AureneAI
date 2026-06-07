@@ -1,0 +1,5 @@
+2026-05-31 17:11:10.815748 - Alice - deposit - 15000 - Success
+2026-05-31 17:11:10.817367 - Bob - deposit - 8000 - Success
+2026-05-31 17:11:10.817367 - Alice - withdraw - 5000 - Success
+2026-05-31 17:11:10.817367 - Bob - withdraw - 3000 - Success
+2026-05-31 17:11:10.817367 - Alice - withdraw - 999999 - Failed: Insufficient funds for this withdrawal

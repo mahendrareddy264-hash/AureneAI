@@ -1,0 +1,8 @@
+{
+  "Food"         : 8000,
+  "Transport"    : 3000,
+  "Shopping"     : 5000,
+  "Entertainment": 2000,
+  "Utilities"    : 2500,
+  "Health"       : 1500
+}

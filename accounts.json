@@ -1,0 +1,14 @@
+[
+  {
+    "account_no": "SB-1001",
+    "owner": "Alice",
+    "account_type": "Savings",
+    "balance": 20000.0
+  },
+  {
+    "account_no": "CU-2002",
+    "owner": "Bob",
+    "account_type": "Current",
+    "balance": 10000.0
+  }
+]

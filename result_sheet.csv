@@ -1,0 +1,11 @@
+rank,name,Maths,Science,English,History,Computer,total,average,grade,result
+1,Carol,95,90,88,92,98,463,92.6,A+,PASS
+2,Grace,91,87,93,89,96,456,91.2,A+,PASS
+3,Alice,88,92,76,81,95,432,86.4,A,PASS
+4,Eve,78,85,69,74,88,394,78.8,B,PASS
+5,Iris,74,78,82,71,80,385,77.0,B,PASS
+6,Henry,62,70,58,65,72,327,65.4,C,PASS
+7,Bob,55,60,72,48,65,300,60.0,C,PASS
+8,Jack,48,52,60,44,55,259,51.8,D,PASS
+9,Dave,42,38,55,40,50,225,45.0,D,PASS
+10,Frank,30,25,45,35,40,175,35.0,D,FAIL
